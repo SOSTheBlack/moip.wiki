@@ -22,8 +22,8 @@ Após realizar o pagamento, é possível acompanhar as alterações de status e 
 
 ## Escolha a melhor integração
 
-Integração | Descrição | Indicação | Conhecimento técnico
----------- | --------- | --------- | --------------------
+Integração | Descrição | Indicação
+---------- | --------- | ---------
 Check-Out Moip | Permite enviar por HTML um valor dinâmico do carrinho de compras do seu site para a página de pagamento do Moip. | ➲ Lojas virtuais de pequeno e médio porte ➲ Quem precisa começar a vender rapidamente ou temporariamente |
 Check-Out Moip 2opasso | Permite enviar por XML um valor dinâmico e os dados do comprador do seu carrinho de compras direto para a segunda etapa da página de pagamento do Moip, reduzindo o processo de compra. | ➲ Lojas virtuais de médio e grande porte ➲ Todos os tipos de negócios online ➲ Quem ainda não pode investir em um checkout próprio ou prefere utilizar o checkout do Moip |
 Check-Out Transparente | Permite a total customização do processo de compra, todas as etapas são feitas em seu próprio ambiente. | ➲ Lojas virtuais de médio e grande porte ➲ Novos modelos de negócios que precisam de customização no pagamento ➲ Quem quer investir na otimização do checkout para aumentar a conversão
