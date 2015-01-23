@@ -29,4 +29,15 @@ Adicionando um novo item no seu facade
 ),
 ```
 
+### Configurações
+Para realizar uma instalação completa basta ir no seu projeto via ssh e realizar o seguinte comando
+```
+php artisan moip:intall
+```
+Com isso será feita a instalação e configuração completa em seu sistema.
+
+Para conferir todos os comandos basta executar `php artisan moip`.
+Para saber detalhes de cada um veja esse página de [Comandos](https://github.com/SOSTheBlack/moip/wiki/Comandos-e-Configura%C3%A7%C3%B5es)
+
+
 
