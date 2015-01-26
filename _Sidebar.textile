@@ -13,3 +13,4 @@
 * "moip:reason":https://github.com/SOSTheBlack/moip/wiki/moip:reason
 * "moip:receiver":https://github.com/SOSTheBlack/moip/wiki/moip:receiver
 * "moip:seeds":https://github.com/SOSTheBlack/moip/wiki/moip:seeds
+"Parâmetros":https://github.com/SOSTheBlack/moip/wiki/Par%C3%A2metros
