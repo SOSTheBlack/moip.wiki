@@ -1,3 +1,15 @@
 "Home":https://github.com/SOSTheBlack/moip/wiki
 "Instalação":https://github.com/SOSTheBlack/moip/wiki/Instala%C3%A7%C3%A3o
 "Comandos e Configurações":https://github.com/SOSTheBlack/moip/wiki/Comandos-e-Configura%C3%A7%C3%B5es
+* "moip:auth":https://github.com/SOSTheBlack/moip/wiki/moip:auth
+* "moip:billet":https://github.com/SOSTheBlack/moip/wiki/moip:billet
+* "moip:creditcard":https://github.com/SOSTheBlack/moip/wiki/moip:creditcard
+* "moip:debit":https://github.com/SOSTheBlack/moip/wiki/moip:debit
+* "moip:debitcard":https://github.com/SOSTheBlack/moip/wiki/moip:debitcard
+* "moip:financing":https://github.com/SOSTheBlack/moip/wiki/moip:financing
+* "moip:install":https://github.com/SOSTheBlack/moip/wiki/moip:install
+* "moip:migrate":https://github.com/SOSTheBlack/moip/wiki/moip:migrate
+* "moip:payment":https://github.com/SOSTheBlack/moip/wiki/moip:payment
+* "moip:reason":https://github.com/SOSTheBlack/moip/wiki/moip:reason
+* "moip:receiver":https://github.com/SOSTheBlack/moip/wiki/moip:receiver
+* "moip:seeds":https://github.com/SOSTheBlack/moip/wiki/moip:seeds
