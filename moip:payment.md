@@ -10,7 +10,7 @@ php artisan moip:payment
 
 Feito isso será executado os seguinte comandos automaticamente:
 * [`moip:billet`](https://github.com/SOSTheBlack/moip/wiki/moip:billet) Configuração do boleto bancário
-* [`moip:credcard`](https://github.com/SOSTheBlack/moip/wiki/moip:credcard) Configuração do cartão de credito
+* [`moip:creditcard`](https://github.com/SOSTheBlack/moip/wiki/moip:creditcard) Configuração do cartão de credito
 * [`moip:financing`](https://github.com/SOSTheBlack/moip/wiki/moip:financing) Configuração do financiamento
 * [`moip:debit`](https://github.com/SOSTheBlack/moip/wiki/moip:debit) Configuração do débito bancário
 * [`moip:debitcard`](https://github.com/SOSTheBlack/moip/wiki/moip:debitcard) Configuração do cartão de débito
