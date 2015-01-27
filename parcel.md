@@ -2,9 +2,9 @@
 ----------------------
 ##### $parcel [$min, $max, $rate , $transfer]
 
-Responsible for the installment which will be available to the paying options.
+Responsável pela parcela que estará disponível no checkout para o meio de pagamento cartão de crédito
 
-1. $min : Quantidade mÃ­nima de parcelas disponível ao pagador.
+1. $min : Quantidade máxima de parcelas disponível ao pagador.
 2. $max : Quantidade máxima de parcelas disponíveis ao pagador.
 3. $rate : Valor de juros a.m por parcela.
 4. $transfer : Caso "true" define que o valor de juros padrão do Moip será pago pelo pagador.
