@@ -14,4 +14,16 @@
 * "moip:receiver":https://github.com/SOSTheBlack/moip/wiki/moip:receiver
 * "moip:seeds":https://github.com/SOSTheBlack/moip/wiki/moip:seeds
 
-"Parâmetros":https://github.com/SOSTheBlack/moip/wiki/Par%C3%A2metros
+"MoipApi:postOrder":https://github.com/SOSTheBlack/moip/wiki/MoipApi::postOrder%28%29
+* "unique":https://github.com/SOSTheBlack/moip/wiki/unique_id
+* "payer":https://github.com/SOSTheBlack/moip/wiki/payer
+* "prices":https://github.com/SOSTheBlack/moip/wiki/prices
+* "reason":https://github.com/SOSTheBlack/moip/wiki/reason
+* "receiver":https://github.com/SOSTheBlack/moip/wiki/receiver
+* "parcel":https://github.com/SOSTheBlack/moip/wiki/parcel
+* "comission":https://github.com/SOSTheBlack/moip/wiki/comission
+* "billet":https://github.com/SOSTheBlack/moip/wiki/billet
+* "message":https://github.com/SOSTheBlack/moip/wiki/message
+* "returnURL":https://github.com/SOSTheBlack/moip/wiki/returnURL
+* "notificationURL":https://github.com/SOSTheBlack/moip/wiki/notificationURL
+* "paymentWay":https://github.com/SOSTheBlack/moip/wiki/paymentWay
