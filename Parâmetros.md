@@ -7,8 +7,8 @@ $data = ['prices' => ['value' => 100] ];
 MoipApi::postOrder($data);
 ```
 
-### Advanced
-Aqui é criado um checkout totalmente customizado, se for enviado todos os dados referente ao cliente o mesmo não precisará se cadastrar na tela intermediadora de pagamento
+### Avançado
+Aqui é criado um checkout totalmente customizado, se for enviado todos os dados referente ao cliente o mesmo não precisará se cadastrar na tela intermediadora de pagamento, podendo assim ser utilizado o checkout transparente
 
 ```
 $data = [
