@@ -1,5 +1,5 @@
 ## Definição
-Com o comando `moip:payment` você define as configurações referente as diverssas formas de pagamento disponíveis pelo moip
+Com o comando `moip:payment` você define as configurações referente as diversas formas de pagamento disponíveis pelo moip
 
 ## Usando
 Pelo terminal no repositório do seu projeto execute o seguinte comando.
