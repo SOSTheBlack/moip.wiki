@@ -32,7 +32,7 @@ Adicionando um novo item no seu facade
 ### Configurações
 Para realizar uma instalação completa basta ir no seu projeto via ssh e realizar o seguinte comando
 ```
-php artisan moip:intall
+php artisan moip:install
 ```
 Com isso será feita a instalação e configuração completa em seu sistema.
 
