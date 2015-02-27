@@ -28,7 +28,6 @@ Route::match(['get', 'post'], '/', function()
     ];
 
     MoipApi::postOrder($data);
-    var_dump(MoipApi::response());
 
     $pgto = [
         "Forma"         => "CartaoCredito",
@@ -48,6 +47,5 @@ Route::match(['get', 'post'], '/', function()
     ];
 
     return MoipController::transparent($pgto);
-    var_dump(MoipController::response());
 });
 ```
