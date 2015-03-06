@@ -1,7 +1,11 @@
-## Checkout transparente (Teste)
+## Checkout transparente
+
+Execute esse comando para publicar os assets do package em sua aplicação
 ```
 php artisan asset:publish sostheblack/moip
 ```
+
+No exemplo abaixo estamos efetuando uma compra com cartão de crédito
 ```
 Route::match(['get', 'post'], '/', function()
 {
@@ -49,3 +53,6 @@ Route::match(['get', 'post'], '/', function()
     return MoipController::transparent($pgto);
 });
 ```
+Para exemplos e formas de pagamento consulto a documentação do moip referente ao checkout transparente: https://labs.moip.com.br/referencia/javascript_de_pagamento/
+
+
