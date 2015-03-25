@@ -33,4 +33,4 @@
 * "notificationURL":https://github.com/SOSTheBlack/moip/wiki/notificationURL
 * "paymentWay":https://github.com/SOSTheBlack/moip/wiki/paymentWay
 
-"Checkout transparente (Teste)":https://github.com/SOSTheBlack/moip/wiki/Checkout-transparente-%28Teste%29
+"Checkout transparente (Teste)":https://github.com/SOSTheBlack/moip/wiki/Checkout-transparente
