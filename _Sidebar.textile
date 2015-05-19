@@ -1,7 +1,7 @@
 "Home":https://github.com/SOSTheBlack/moip/wiki
 "Instalação":https://github.com/SOSTheBlack/moip/wiki/Instala%C3%A7%C3%A3o
 "Comandos e Configurações":https://github.com/SOSTheBlack/moip/wiki/Comandos-e-Configura%C3%A7%C3%B5es
-* "moip:auth":https://github.com/SOSTheBlack/moip/wiki/moip:assets
+* "moip:assets":https://github.com/SOSTheBlack/moip/wiki/moip:assets
 * "moip:auth":https://github.com/SOSTheBlack/moip/wiki/moip:auth
 * "moip:billet":https://github.com/SOSTheBlack/moip/wiki/moip:billet
 * "moip:config":https://github.com/SOSTheBlack/moip/wiki/moip:config
